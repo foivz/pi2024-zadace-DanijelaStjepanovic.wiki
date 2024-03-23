@@ -89,11 +89,11 @@ Nije potrebno navoditi dodatne aspekte.
 
 |**Identifikator**|**FZ-1**|
 |-------------|---------------|
-|**Zahtjev**||
-|**Obrazloženje**||
-|**Način provjere**||
-|**Prioritet [1-5]**||
-|**Izvor**||
+|**Zahtjev**|Sustav će omogućiti korisnicima dodavanje i brisanje narudžbe u košaricu. |
+|**Obrazloženje**| Mezo će omogućiti korisnicima jednostavan odabir narudžbe i kratkotrajno zadržavanje u košarici dok korisnik ne odluči ukloniti izbor  ili nastaviti na transakciju. |
+|**Način provjere**|Klikom na košaricu i na _"X" _, ukloniti će se narudžba iz košarice, ali ako kliknete _"Nastavi na kupnju"_, dovesti će korisnika do načina plaćanja i izvršavanje transakcije.|
+|**Prioritet [1-5]**|1|
+|**Izvor**|Korisnici sustava Mezo SCVZ|
 
 |**Identifikator**|**FZ-2**|
 |-------------|---------------|
