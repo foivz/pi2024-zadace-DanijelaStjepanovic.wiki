@@ -62,7 +62,8 @@ U **poglavlju 5** predstavljam vizualni prikaz interakcije korisnika s aplikacij
 
 # 2. OPĆENITI OPIS
 ## 2.1. Perspektiva proizvoda
-Mezo je izmišljen kao softver uz pratnju već postojećeg većeg sustava koji koristi SCVZ radi upravljanja operacijama restorana. Iz tog razloga bit će potrebno da softver Mezo komunicira s različitim elementima već postojećeg većeg sustava, kao što je baza podataka koja sadrži sva moguća odobrena jela i bazu podataka za pohranu narudžbi i podataka studenata. Također će morati omogućiti pristup ISSP sustavu kako bi osigurali jednostavnu pohranu kupona nakon obavljenog broja recenzija hrane. Temeljem toga, Mezo ima neizravnu ovisnost prema AAI korisničkim računom zbog korisničkih podataka.
+Mezo je izmišljen kao softver uz pratnju već postojećeg većeg sustava koji koristi SCVZ radi upravljanja operacijama restorana. Iz tog razloga bit će potrebno da softver Mezo komunicira s različitim elementima već postojećeg većeg sustava, kao što je baza podataka koja sadrži sva moguća odobrena jela i bazu podataka za pohranu narudžbi i podataka studenata. Također će morati omogućiti pristup ISSP sustavu kako bi osigurali jednostavnu pohranu kupona nakon obavljenog broja recenzija hrane. Temeljem toga, Mezo ima neizravnu ovisnost prema AAI korisničkim računom zbog korisničkih podataka. Sustav bi mogao koristiti određene komunikacijske tehnologije kao PCP/IP kao također NFC tohnologiju za transakciju narudžbi ali nisu striktno nužne za ovo softversko rješenje.Iz tog razloga, odnos između nedređenim sustavom bi imao API pristup.
+## 2.2. Funkcije proizvoda
 
 
 
