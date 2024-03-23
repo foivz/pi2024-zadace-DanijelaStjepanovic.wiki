@@ -97,11 +97,11 @@ Nije potrebno navoditi dodatne aspekte.
 
 |**Identifikator**|**FZ-2**|
 |-------------|---------------|
-|**Zahtjev**||
-|**Obrazloženje**||
+|**Zahtjev**|Sustav će omogućiti korisnicima pretraživanje i provjeru dostupnosti pojedinih obroka za narudžbu|
+|**Obrazloženje**|Mezo će omogućiti brzo i jednostavno pronalaženje obroka.|
 |**Način provjere**||
-|**Prioritet [1-5]**||
-|**Izvor**||
+|**Prioritet [1-5]**|3|
+|**Izvor**|Korisnici sustava Mezo SCVZ|
 
 |**Identifikator**|**FZ-3**|
 |-------------|---------------|
