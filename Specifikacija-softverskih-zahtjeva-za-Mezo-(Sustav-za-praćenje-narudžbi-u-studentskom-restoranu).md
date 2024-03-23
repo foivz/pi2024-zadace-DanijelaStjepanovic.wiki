@@ -63,7 +63,21 @@ U **poglavlju 5** predstavljam vizualni prikaz interakcije korisnika s aplikacij
 # 2. OPĆENITI OPIS
 ## 2.1. Perspektiva proizvoda
 Mezo je izmišljen kao softver uz pratnju već postojećeg većeg sustava koji koristi SCVZ radi upravljanja operacijama restorana. Iz tog razloga bit će potrebno da softver Mezo komunicira s različitim elementima već postojećeg većeg sustava, kao što je baza podataka koja sadrži sva moguća odobrena jela i bazu podataka za pohranu narudžbi i podataka studenata. Također će morati omogućiti pristup ISSP sustavu kako bi osigurali jednostavnu pohranu kupona nakon obavljenog broja recenzija hrane. Temeljem toga, Mezo ima neizravnu ovisnost prema AAI korisničkim računom zbog korisničkih podataka. Sustav bi mogao koristiti određene komunikacijske tehnologije kao PCP/IP kao također NFC tohnologiju za transakciju narudžbi ali nisu striktno nužne za ovo softversko rješenje.Iz tog razloga, odnos između nedređenim sustavom bi imao API pristup.
+
 ## 2.2. Funkcije proizvoda
+Korisnici će od Mezo očekivati mogućnosti kao što su:
+* jednostvano praćenje narudžbe
+* primjetni utjecaj recenziranja obroka
+* praćenje à la carte narudžbi
+* ograničavanje jela sa najmanje pozitivnih recenzija
+* pristup automatsko generiranom kuponu
+
+## 2.3.Karakteristike proizvoda
+Korisnici koji će koristiti softversko rješenje Mezo su studenti koji korist SCVZ restoran, zaposlenici menze, voditelji menze te tehničara sustava koji pregledava moguće tehničke poteškoće. Stoga možemo navesti tri korisničke uloge - _student_, _osoblje_ i _voditelj_. Svaki korisnik će se prvobitno prijaviti u sustav Mezo sa AAI korisničkim podacima. Uloga _voditelj_ će imati najvišu mogućnost nadogradnje i nadgledanja sustava, dok uloga _osoblje_ će imati pristup određenim dijelovima Mezo softverskog rješenja, kao što je "Promjeni status narudžbe" ili pregled recenzija jela koje je osoblje pripremilo. Samo se od voditelja i tehničara očekuje malo naprednija razina računalne i tehničke pismenosti zbog njihove veoma važne uloge.
+
+## Ograničenja
+
+
 
 
 
