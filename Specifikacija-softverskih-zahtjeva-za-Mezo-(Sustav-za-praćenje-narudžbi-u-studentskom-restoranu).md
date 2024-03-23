@@ -75,7 +75,18 @@ Korisnici će od Mezo očekivati mogućnosti kao što su:
 ## 2.3.Karakteristike proizvoda
 Korisnici koji će koristiti softversko rješenje Mezo su studenti koji korist SCVZ restoran, zaposlenici menze, voditelji menze te tehničara sustava koji pregledava moguće tehničke poteškoće. Stoga možemo navesti tri korisničke uloge - _student_, _osoblje_ i _voditelj_. Svaki korisnik će se prvobitno prijaviti u sustav Mezo sa AAI korisničkim podacima. Uloga _voditelj_ će imati najvišu mogućnost nadogradnje i nadgledanja sustava, dok uloga _osoblje_ će imati pristup određenim dijelovima Mezo softverskog rješenja, kao što je "Promjeni status narudžbe" ili pregled recenzija jela koje je osoblje pripremilo. Samo se od voditelja i tehničara očekuje malo naprednija razina računalne i tehničke pismenosti zbog njihove veoma važne uloge.
 
-## Ograničenja
+## 2.4. Ograničenja
+Jedino ograničenje skojim se softversko rješenje Mezo može susrećati jeste promjene zakonskih regulativa poput GDPR(Opća odredba o zaštiti podataka). Zbog toga svi korisnici sustava, psebice voditelji, imaju glavnu zadaću osigurati samo određenima pristup privatnim podacima. Na temelju navedene domene i karakteristika rješenja, moguće su prilagodbe s obzirom na postojeći sustav koji sadrži baze podataka koje imaju jako veliki utjecaj na Mezo softversko rješenje. Osim toga, moderni računalni hardver će biti više nego dovoljan da pokrene i u potpunosti omogući brzi rad softvera. Korisnik nije naveo nikakva ograničenja u pogledu metodologije, alata i tehnologije.
+
+## 2.5. Pretpostavke i ovisnosti
+Praćenje narudžbi studenata menze i njezin status je unaprijed definiran i nije podložan promjenama, ali mogućnost stvaranja recenzija ili dodavanje novih mogućnosti u softversko rješenje će biti podložan promjenama. Također su moguće promjene zakona o prehrani studenta koje se najavljuju godinu unaprijed, što neće stvarati nelagode prilikom izrade ili nadogradnje softverskog rješenja.
+
+## 2.6. Ostalo
+
+Nije potrebno navoditi dodatne aspekte.
+
+# 3. SPECIFIČNI FUNKCIONALNI ZAHTJEVI
+
 
 
 
