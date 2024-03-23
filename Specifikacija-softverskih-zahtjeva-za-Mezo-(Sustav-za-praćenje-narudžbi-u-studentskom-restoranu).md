@@ -87,10 +87,69 @@ Nije potrebno navoditi dodatne aspekte.
 
 # 3. SPECIFIČNI FUNKCIONALNI ZAHTJEVI
 
+|**Identifikator**|**FZ-1**|
+|-------------|---------------|
+|**Zahtjev**||
+|**Obrazloženje**||
+|**Način provjere**||
+|**Prioritet [1-5]**||
+|**Izvor**||
 
+|**Identifikator**|**FZ-2**|
+|-------------|---------------|
+|**Zahtjev**||
+|**Obrazloženje**||
+|**Način provjere**||
+|**Prioritet [1-5]**||
+|**Izvor**||
 
+|**Identifikator**|**FZ-3**|
+|-------------|---------------|
+|**Zahtjev**||
+|**Obrazloženje**||
+|**Način provjere**||
+|**Prioritet [1-5]**||
+|**Izvor**||
 
+|**Identifikator**|**FZ-4**|
+|-------------|---------------|
+|**Zahtjev**||
+|**Obrazloženje**||
+|**Način provjere**||
+|**Prioritet [1-5]**||
+|**Izvor**||
 
+|**Identifikator**|**FZ-5**|
+|-------------|---------------|
+|**Zahtjev**||
+|**Obrazloženje**||
+|**Način provjere**||
+|**Prioritet [1-5]**||
+|**Izvor**||
+
+|**Identifikator**|**FZ-6**|
+|-------------|---------------|
+|**Zahtjev**||
+|**Obrazloženje**||
+|**Način provjere**||
+|**Prioritet [1-5]**||
+|**Izvor**||
+
+|**Identifikator**|**FZ-7**|
+|-------------|---------------|
+|**Zahtjev**||
+|**Obrazloženje**||
+|**Način provjere**||
+|**Prioritet [1-5]**||
+|**Izvor**||
+
+|**Identifikator**|**FZ-8**|
+|-------------|---------------|
+|**Zahtjev**||
+|**Obrazloženje**||
+|**Način provjere**||
+|**Prioritet [1-5]**||
+|**Izvor**||
 
 
 
