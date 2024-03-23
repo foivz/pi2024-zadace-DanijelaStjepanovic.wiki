@@ -3,7 +3,7 @@
 > * Autor: Danijela Stjepanović
 > * Datum: 22.3.2024.
 
-# 1. Uvod
+# 1. UVOD
 ## 1.1. Svrha
 Ovaj dokument pruža specifikacije softverskih zahtjeva za softver dizajniran za temeljito praćenje preferencija i povratnih informacija studenata. Svrha je stalno poboljšavati uslugu i ponudu hrane. Ciljana publika za ovu specifikaciju uključuje pojedince odgovorne za razvoj, implementaciju i korištenje sustava. To uključuje programere, njihove nadređene, upravu studentskog restorana, kao i osoblje i studente koji koriste usluge restorana. Ovaj dokument će pružiti sve bitne informacije o zahtjevima sustava, funkcionalnosti i očekivanjima. Također će pružiti sveobuhvatan pregled za buduće faze razvoja i implementacije.
 ## 1.2. Opseg
@@ -59,4 +59,12 @@ U **poglavlju 2** pružamo detaljan pregled Mezo aplikacije, uključujući njego
 **Poglavlje 3** označava specifične funkcijonalne zahtjeve Mezo aplikacije dovoljno detaljno za dizajnere i programere da počnu stvarati rješenja, kao i količinu realizacije.
 U **poglavlju 4** navodimo zahtjeve koji utječu na izgled i vizualni prikaz završnog proizvoda, kao i upotrebljivost softvera sa bilo kojeg korisnika. Jako nam je važnost sigurnost korisnika pa ćemo i navesti standarde i propise kojega će se aplikacija Mezo pridržavati.
 U **poglavlju 5** predstavljam vizualni prikaz interakcije korisnika s aplikacijom Mezo koja bi bila prva incijalna skica. Kao i sve, prvobitna slika ne mora se slagati sa završnim proizvodom.
+
+# 2. OPĆENITI OPIS
+## 2.1. Perspektiva proizvoda
+Mezo je izmišljen kao softver uz pratnju već postojećeg većeg sustava koji koristi SCVZ radi upravljanja operacijama restorana. Iz tog razloga bit će potrebno da softver Mezo komunicira s različitim elementima već postojećeg većeg sustava, kao što je baza podataka koja sadrži sva moguća odobrena jela i bazu podataka za pohranu narudžbi i podataka studenata. Također će morati omogućiti pristup ISSP sustavu kako bi osigurali jednostavnu pohranu kupona nakon obavljenog broja recenzija hrane. Temeljem toga, Mezo ima neizravnu ovisnost prema AAI korisničkim računom zbog korisničkih podataka.
+
+
+
+
 
