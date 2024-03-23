@@ -1,3 +1,8 @@
+> * Kolegij: Programsko inženjerstvo
+> * Akademska godina: 2023./2024.
+> * Autor: Danijela Stjepanović
+> * Datum: 22.3.2024.
+
 # 1. Uvod
 ## 1.1. Svrha
 Ovaj dokument pruža specifikacije softverskih zahtjeva za softver dizajniran za temeljito praćenje preferencija i povratnih informacija studenata. Svrha je stalno poboljšavati uslugu i ponudu hrane. Ciljana publika za ovu specifikaciju uključuje pojedince odgovorne za razvoj, implementaciju i korištenje sustava. To uključuje programere, njihove nadređene, upravu studentskog restorana, kao i osoblje i studente koji koriste usluge restorana. Ovaj dokument će pružiti sve bitne informacije o zahtjevima sustava, funkcionalnosti i očekivanjima. Također će pružiti sveobuhvatan pregled za buduće faze razvoja i implementacije.
@@ -42,4 +47,16 @@ _Tablica 3. Primjer obroka_
 * À la carte - Studentski restoran; Restoran pokraj menze u vlasništvu SCVZ.
 * Recenzija - Studentska kritička procjena ili osvrt na obrok nakon što ga konzumira.
 * Poklon bon - Kupon koji se može zamjeniti za besplatan obrak u menzi.
+
+## 1.4. Reference
+1. “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841 
+2. Dokument opisa problemske domene 
+3. AAI Edu Available: https://moj.aaiedu.hr 
+4. Popis jela Available: https://www.scvz.unizg.hr/jelovnik-varazdin/
+
+## 1.5. Struktura dokumenta
+U **poglavlju 2** pružamo detaljan pregled Mezo aplikacije, uključujući njegove interakcije sa korisnicima i ostalim sustavima, kako funkcijonira te glavne značajke koje bi korisnik očekivao u softverskom rješanju. Također su navedeni aspekti programske domene koji mogu ograničiti razvoj Mezo aplikacije.
+**Poglavlje 3** označava specifične funkcijonalne zahtjeve Mezo aplikacije dovoljno detaljno za dizajnere i programere da počnu stvarati rješenja, kao i količinu realizacije.
+U **poglavlju 4** navodimo zahtjeve koji utječu na izgled i vizualni prikaz završnog proizvoda, kao i upotrebljivost softvera sa bilo kojeg korisnika. Jako nam je važnost sigurnost korisnika pa ćemo i navesti standarde i propise kojega će se aplikacija Mezo pridržavati.
+U **poglavlju 5** predstavljam vizualni prikaz interakcije korisnika s aplikacijom Mezo koja bi bila prva incijalna skica. Kao i sve, prvobitna slika ne mora se slagati sa završnim proizvodom.
 
