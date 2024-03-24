@@ -187,3 +187,6 @@ U budućim verzijama sustava, ostali zahtjevi će biti dodani. Kao što su:
 
 ## 5.2. Skica zaslona recenziranja obroka Pizza Capricciosa
 ![Slika 2. Skica zaslona recenziranja obroka Pizza Capricciosa](https://github.com/foivz/pi2024-zadace-DanijelaStjepanovic/blob/master/Documentation/Recenziranje.png)
+
+## 5.3. Skica zaslona za praćenje korisnika i njegovih kupona
+![Slika 3. Skica zaslona za praćenje korisnika i njegovih kupona](https://github.com/foivz/pi2024-zadace-DanijelaStjepanovic/blob/master/Documentation/Vidljivost%20korisnosti%20kupona.png)
