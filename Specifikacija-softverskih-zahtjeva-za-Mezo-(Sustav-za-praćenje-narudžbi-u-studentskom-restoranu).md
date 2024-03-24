@@ -91,7 +91,7 @@ Nije potrebno navoditi dodatne aspekte.
 |-------------|---------------|
 |**Zahtjev**|Sustav će omogućiti korisnicima unos recenzije narudžbe kojeg su konzumirali.|
 |**Obrazloženje**| Mezo će omogućiti korisnicima priliku recenzirati jelo koje su konzumirali pod predpostavkom da unaprijed nisu recenzirali taj obrok.|
-|**Način provjere**|Student će moći dati recenziju za narudžbu koja je bila unutar poslijednjih 24 sata. Ocjenjivanje je teljeneo na skali od 1 do 5, pri čemu se ocjenjuje okus i količina hrane. Moguć je unos komentara. Zbog toga, voditelj menze ima uvid o kvaliteti obroka |
+|**Način provjere**|Student će moći dati recenziju za narudžbu koja je bila unutar poslijednjih 24 sata. Ocjenjivanje je temeljeno na skali od 1 do 5, pri čemu se ocjenjuje okus i količina hrane. Moguć je unos komentara. Zbog toga, voditelj menze ima uvid o kvaliteti obroka. |
 |**Prioritet [1-5]**|1|
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
 
@@ -105,16 +105,16 @@ Nije potrebno navoditi dodatne aspekte.
 
 |**Identifikator**|**FZ-3**|
 |-------------|---------------|
-|**Zahtjev**|Sustav će omogućiti stvaranje e à la carte narudžbi kroz Mezo aplikaciju.|
-|**Obrazloženje**|Mezo će omogućiti studentima naručivanje na aplikaciji umjesto na blagajni menze. Time bi se smanjilo čekanje tijekom kritičnih sati u menzi.|
-|**Način provjere**|Studentski dio aplikacije će prikazivati status narudžbe koji ima četiri faze: _narudžba zadana_, _u obradi_, _jelo pripremljeno_ i _posluženo_.|
+|**Zahtjev**|Sustav će omogućiti studentima stvaranje e à la carte narudžbi kroz Mezo aplikaciju.|
+|**Obrazloženje**|Mezo će omogućiti studentima naručivanje na aplikaciji umjesto na blagajni menze. Time bi se smanjilo čekanje tijekom kritičnih sati u menzi. Studenti će moći naručiti samo cijeli meni, bez izbacivanja ili dodavanja pojedinih stavki obroka.|
+|**Način provjere**|Studentski dio aplikacije će prikazivati status narudžbe koji ima četiri faze: _narudžba zadana_, _u obradi_, _jelo pripremljeno_ i _posluženo_. Zaposlenici će moći evidentirati kojem studentu pripada koja narudžba uz pomoć identifikacijskog broja X-ice.|
 |**Prioritet [1-5]**||
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 |**Identifikator**|**FZ-4**|
 |-------------|---------------|
-|**Zahtjev**||
-|**Obrazloženje**||
+|**Zahtjev**|Sustav će omogućiti zaposlenicima prikaz à la carte narudžbi kroz Mezo aplikaciju. |
+|**Obrazloženje**|Mezo će omogućiti zaposlenicima restorana detaljan pregled pojedine naručene narudžbe. Moći će |
 |**Način provjere**||
 |**Prioritet [1-5]**||
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
