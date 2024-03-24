@@ -85,7 +85,7 @@ Praćenje narudžbi studenata menze i njezin status je unaprijed definiran i nij
 
 Nije potrebno navoditi dodatne aspekte.
 
-# 3. SPECIFIČNI FUNKCIONALNI ZAHTJEVI
+# 3. FUNKCIONALNI ZAHTJEVI
 
 |**Identifikator**|**FZ-1**|
 |-------------|---------------|
@@ -97,10 +97,10 @@ Nije potrebno navoditi dodatne aspekte.
 
 |**Identifikator**|**FZ-2**|
 |-------------|---------------|
-|**Zahtjev**|Sustav će omogućiti stvaranje poklon bonova u kupone.|
+|**Zahtjev**|Sustav će omogućiti korištenje poklon bonova.|
 |**Obrazloženje**|Mezo će omogućiti studentu da uz pomoć kupona plati svoju narudžbu. Temeljem toga, studentu će se smanjiti saldo kupona prilikom plaćanja narudžbe kuponima.|
 |**Način provjere**|Nakon što student uspješno recenzira obroke, na Mezi će se generirati poklon bon koji se može iskoristiti na blagajni. Sustav će povlačiti podatke iz baze podataka studenata i time će se voditi evidencija iskorištenih i dobivenih kupona.|
-|**Prioritet [1-5]**|2|
+|**Prioritet [1-5]**|1|
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 |**Identifikator**|**FZ-3**|
@@ -113,9 +113,9 @@ Nije potrebno navoditi dodatne aspekte.
 
 |**Identifikator**|**FZ-4**|
 |-------------|---------------|
-|**Zahtjev**|Sustav će omogućiti zaposlenicima prikaz à la carte narudžbi kroz Mezo aplikaciju. |
-|**Obrazloženje**|Mezo će omogućiti zaposlenicima restorana detaljan pregled pojedine naručene narudžbe.|
-|**Način provjere**|Zaposlenici će moći mjenjati status narudžbe koji će studenti moći vidjeti.|
+|**Zahtjev**|Sustav će omogućiti studentima dodavanje narudžbi u košaricu. |
+|**Obrazloženje**|Mezo će omogućiti studentima kratkotrajno zadržavanje narudžbe u košarici sve dok ne odluče obaviti transakciju.|
+|**Način provjere**|Klikom na meniji, student ima opciju _"Dodaj u košaricu"_. Također, ako odluči kliknuti na _"Košaricu"_, može odabrati povećanje količine i nastaviti na transakciju.|
 |**Prioritet [1-5]**|2|
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
 
@@ -124,7 +124,7 @@ Nije potrebno navoditi dodatne aspekte.
 |**Zahtjev**|Sustav  će omogućiti prikaz katalog dostupnih jela iz baze podataka odobrenih jela. |
 |**Obrazloženje**|Iz baze podataka će se dohvatiti ponuda najuspješnije recenziranih obroka i na temelju toga će se definirati tri menija koji se sastoji od juhe, glavnog jela, prilog i desert.|
 |**Način provjere**|Temeljem evidencije proteklih narudžbi, sustav će zapisati da je određeno jelo na stanju i da nije bilo u ponudi duži period.|
-|**Prioritet [1-5]**|4|
+|**Prioritet [1-5]**|1|
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 |**Identifikator**|**FZ-6**|
@@ -150,6 +150,30 @@ Nije potrebno navoditi dodatne aspekte.
 |**Način provjere**|Voditelj će imati pristup sučelju za uređivanje odobrenih jela. U njoj će biti omogućena opcija za uklanjanje pri čemu će se baza podataka ažurirati i pobrinuti da se meniji vise ne prikazuje studentima. |
 |**Prioritet [1-5]**|3|
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
+
+## 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
+U inicijalnoj verziji softvera biti će realizirani samo zahtjevi sa najvećim prioritetom. To uključuje:
+* **FZ-1** - Sustav će omogućiti korisnicima unos recenzije narudžbe kojeg su konzumirali.
+* **FZ-2** - Sustav će omogućiti korištenje poklon bonova.
+* **FZ-3** - Sustav će omogućiti studentima stvaranje à la carte narudžbi kroz Mezo aplikaciju.|
+* **FZ-7** - Sustav će omogućiti prijavu korisnika u sustav.
+* **FZ-8** - Sustav će omogućiti uklanjanje menija iz odobrenih jela.
+U budućim verzijama sustava, ostali zahtjevi će biti dodani. Kao što su:
+* **FZ-4** - Sustav će omogućiti studentima dodavanje narudžbi u košaricu.
+* **FZ-5** - Sustav  će omogućiti prikaz katalog dostupnih jela iz baze podataka odobrenih jela. 
+* **FZ-6** - Sustav će omogućiti uvid u stanje u modulu za izvještavanje.
+
+# 4. NEFUNKCIONALNI ZAHTJEVI
+## 4.1. Izgled softvera 
+* **NFZ-1** - Sustav će koristiti korporativan stil 
+* **NFZ-2** - Sustav će koristiti paletu boja sa brendom korisnika
+* **NFZ-3** - Sustav će sadržavati moderan stil prepoznatljivog tipa
+
+## 4.2. Upotrebljivost softvera 
+* **NFZ-4** - Sustav će imati olakšan pristup za disleksične i slabovidne osobe.
+
+## 4.3. Sigurnost i privatnost 
+* **NFZ-5** - Sustav će upotrebljavati podatke studenata i zaposlenih u skladu sa odredbama GDPR-a.
 
 
 
