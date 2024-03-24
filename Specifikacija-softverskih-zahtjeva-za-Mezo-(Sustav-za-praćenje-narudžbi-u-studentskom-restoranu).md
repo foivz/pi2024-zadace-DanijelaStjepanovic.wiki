@@ -89,27 +89,27 @@ Nije potrebno navoditi dodatne aspekte.
 
 |**Identifikator**|**FZ-1**|
 |-------------|---------------|
-|**Zahtjev**|Sustav će omogućiti korisnicima dodavanje i brisanje narudžbe u košaricu. |
-|**Obrazloženje**| Mezo će omogućiti korisnicima jednostavan odabir narudžbe i kratkotrajno zadržavanje u košarici dok korisnik ne odluči ukloniti izbor  ili nastaviti na transakciju. |
-|**Način provjere**|Klikom na košaricu i na _"X"_, ukloniti će se narudžba iz košarice, ali ako kliknete _"Nastavi na kupnju"_, dovesti će korisnika do načina plaćanja i izvršavanje transakcije.|
+|**Zahtjev**|Sustav će omogućiti korisnicima recenziranje narudžbe kojeg su konzumirali.|
+|**Obrazloženje**| Mezo će omogućiti korisnicima priliku recenzirati jelo koje su konzumirali pod predpostavkom da unaprijed nisu recenzirali taj obrok.|
+|**Način provjere**|Student će moći dati recenziju za narudžbu koja je bila unutar poslijednjih 24 sata. Ocjenjivanje je teljeneo na skali od 1 do 5, pri čemu se ocjenjuje okus i količina hrane. Moguć je unos komentara. Zbog toga, voditelj menze ima uvid o kvaliteti obroka |
 |**Prioritet [1-5]**|1|
-|**Izvor**|Korisnici sustava Mezo SCVZ|
+|**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 |**Identifikator**|**FZ-2**|
 |-------------|---------------|
-|**Zahtjev**|Sustav će omogućiti korisnicima pretraživanje i provjeru dostupnosti pojedinih obroka za narudžbu|
-|**Obrazloženje**|Mezo će omogućiti brzo i jednostavno pronalaženje obroka.|
-|**Način provjere**||
-|**Prioritet [1-5]**|3|
-|**Izvor**|Korisnici sustava Mezo SCVZ|
+|**Zahtjev**|Sustav će omogućiti stvaranje poklon bonova u kupone.|
+|**Obrazloženje**|Mezo će omogućiti studentu da uz pomoć kupona plati svoju narudžbu. Temeljem toga, studentu će se smanjiti saldo kupona prilikom plaćanja narudžbe kuponima.|
+|**Način provjere**|Nakon što student uspješno recenzira obroke, na Mezi će se generirati poklon bon koji se može iskoristiti na blagajni. Sustav će povlačiti podatke iz baze podataka studenata i time će se voditi evidencija iskorištenih i dobivenih kupona.|
+|**Prioritet [1-5]**|2|
+|**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 |**Identifikator**|**FZ-3**|
 |-------------|---------------|
-|**Zahtjev**||
-|**Obrazloženje**||
+|**Zahtjev**|Sustav će omogućiti stvaranje e à la carte narudžbi kroz Mezo aplikaciju.|
+|**Obrazloženje**|Mezo će omogućiti studentima naručivanje na aplikaciji umjesto na blagajni menze.|
 |**Način provjere**||
 |**Prioritet [1-5]**||
-|**Izvor**||
+|**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 |**Identifikator**|**FZ-4**|
 |-------------|---------------|
@@ -117,7 +117,7 @@ Nije potrebno navoditi dodatne aspekte.
 |**Obrazloženje**||
 |**Način provjere**||
 |**Prioritet [1-5]**||
-|**Izvor**||
+|**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 |**Identifikator**|**FZ-5**|
 |-------------|---------------|
@@ -125,7 +125,7 @@ Nije potrebno navoditi dodatne aspekte.
 |**Obrazloženje**||
 |**Način provjere**||
 |**Prioritet [1-5]**||
-|**Izvor**||
+|**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 |**Identifikator**|**FZ-6**|
 |-------------|---------------|
@@ -133,7 +133,7 @@ Nije potrebno navoditi dodatne aspekte.
 |**Obrazloženje**||
 |**Način provjere**||
 |**Prioritet [1-5]**||
-|**Izvor**||
+|**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 |**Identifikator**|**FZ-7**|
 |-------------|---------------|
@@ -141,7 +141,7 @@ Nije potrebno navoditi dodatne aspekte.
 |**Obrazloženje**||
 |**Način provjere**||
 |**Prioritet [1-5]**||
-|**Izvor**||
+|**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 |**Identifikator**|**FZ-8**|
 |-------------|---------------|
@@ -149,7 +149,7 @@ Nije potrebno navoditi dodatne aspekte.
 |**Obrazloženje**||
 |**Način provjere**||
 |**Prioritet [1-5]**||
-|**Izvor**||
+|**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 
 
