@@ -190,7 +190,7 @@ U budućim verzijama sustava, ostali zahtjevi će biti dodani. Kao što su:
 * **NFZ-4** - Sustav će upotrebljavati podatke studenata i zaposlenih u skladu sa odredbama GDPR-a.
 
 # 5. SKICE ZASLONA
-## 5.1. Slika zaslona za Prijavu u sustav
+## 5.1. Skica zaslona za Prijavu u sustav
 ![Slika 1. Skica zaslona za Prijavu u sustav](https://github.com/foivz/pi2024-zadace-DanijelaStjepanovic/blob/master/Documentation/login%20page.png)
 
 ## 5.2. Skica zaslona recenziranja obroka Pizza Capricciosa
