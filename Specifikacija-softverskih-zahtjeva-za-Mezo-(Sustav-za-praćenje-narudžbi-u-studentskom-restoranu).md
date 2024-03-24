@@ -105,18 +105,18 @@ Nije potrebno navoditi dodatne aspekte.
 
 |**Identifikator**|**FZ-3**|
 |-------------|---------------|
-|**Zahtjev**|Sustav će omogućiti studentima stvaranje e à la carte narudžbi kroz Mezo aplikaciju.|
+|**Zahtjev**|Sustav će omogućiti studentima stvaranje à la carte narudžbi kroz Mezo aplikaciju.|
 |**Obrazloženje**|Mezo će omogućiti studentima naručivanje na aplikaciji umjesto na blagajni menze. Time bi se smanjilo čekanje tijekom kritičnih sati u menzi. Studenti će moći naručiti samo cijeli meni, bez izbacivanja ili dodavanja pojedinih stavki obroka.|
 |**Način provjere**|Studentski dio aplikacije će prikazivati status narudžbe koji ima četiri faze: _narudžba zadana_, _u obradi_, _jelo pripremljeno_ i _posluženo_. Zaposlenici će moći evidentirati kojem studentu pripada koja narudžba uz pomoć identifikacijskog broja X-ice.|
-|**Prioritet [1-5]**||
+|**Prioritet [1-5]**|4|
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 |**Identifikator**|**FZ-4**|
 |-------------|---------------|
 |**Zahtjev**|Sustav će omogućiti zaposlenicima prikaz à la carte narudžbi kroz Mezo aplikaciju. |
 |**Obrazloženje**|Mezo će omogućiti zaposlenicima restorana detaljan pregled pojedine naručene narudžbe.|
-|**Način provjere**||
-|**Prioritet [1-5]**||
+|**Način provjere**|Zaposlenici će moći mjenjati status narudžbe koji će studenti moći vidjeti.|
+|**Prioritet [1-5]**|2|
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 |**Identifikator**|**FZ-5**|
@@ -137,18 +137,18 @@ Nije potrebno navoditi dodatne aspekte.
 
 |**Identifikator**|**FZ-7**|
 |-------------|---------------|
-|**Zahtjev**||
-|**Obrazloženje**||
-|**Način provjere**||
-|**Prioritet [1-5]**||
+|**Zahtjev**|Sustav će omogućiti prijavu korisnika u sustav.|
+|**Obrazloženje**|Mezo će pružiti jednostavljno sučelje u kojemu će se studenti i zaposlenici prijaviti kako bi koristili softversko rješenje. Moguće su prijave s pomoću x-ice ili ručno na temelju JMBAG. No, ipak će najjednostavnija prijava biti preko AAI korisničkog računa.|
+|**Način provjere**|Nakon unosa podataka i klikom na _"Dalje"_ , korisnika se vodi do stranice sa nedavnim recenzijama ili ponudom menija.|
+|**Prioritet [1-5]**|1|
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 |**Identifikator**|**FZ-8**|
 |-------------|---------------|
-|**Zahtjev**||
-|**Obrazloženje**||
-|**Način provjere**||
-|**Prioritet [1-5]**||
+|**Zahtjev**|Sustav će omogućiti uklanjanje menija iz odobrenih jela.|
+|**Obrazloženje**|Zbog nedovoljnog broja ocjena koje su ispod dozvoljenog praga ocjene, zaposlenik će moći ukloniti meniji iz ponude pri čemu se studentu neće više prikazivati u Mezo softverskom rješenju.|
+|**Način provjere**|Voditelj će imati pristup sučelju za uređivanje odobrenih jela. U njoj će biti omogućena opcija za uklanjanje pri čemu će se baza podataka ažurirati i pobrinuti da se meniji vise ne prikazuje studentima. |
+|**Prioritet [1-5]**|3|
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 
