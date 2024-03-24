@@ -97,7 +97,7 @@ Nije potrebno navoditi dodatne aspekte.
 
 |**Identifikator**|**FZ-2**|
 |-------------|---------------|
-|**Zahtjev**|Sustav će omogućiti korištenje poklon bonova.|
+|**Zahtjev**|Sustav će omogućiti studentu korištenje poklon bonova.|
 |**Obrazloženje**|Mezo će omogućiti studentu da uz pomoć kupona plati svoju narudžbu. Temeljem toga, studentu će se smanjiti saldo kupona prilikom plaćanja narudžbe kuponima.|
 |**Način provjere**|Nakon što student uspješno recenzira obroke, na Mezi će se generirati poklon bon koji se može iskoristiti na blagajni. Sustav će povlačiti podatke iz baze podataka studenata i time će se voditi evidencija iskorištenih i dobivenih kupona.|
 |**Prioritet [1-5]**|1|
@@ -108,7 +108,7 @@ Nije potrebno navoditi dodatne aspekte.
 |**Zahtjev**|Sustav će omogućiti studentima stvaranje à la carte narudžbi kroz Mezo aplikaciju.|
 |**Obrazloženje**|Mezo će omogućiti studentima naručivanje na aplikaciji umjesto na blagajni menze. Time bi se smanjilo čekanje tijekom kritičnih sati u menzi. Studenti će moći naručiti samo cijeli meni, bez izbacivanja ili dodavanja pojedinih stavki obroka.|
 |**Način provjere**|Studentski dio aplikacije će prikazivati status narudžbe koji ima četiri faze: _narudžba zadana_, _u obradi_, _jelo pripremljeno_ i _posluženo_. Zaposlenici će moći evidentirati kojem studentu pripada koja narudžba uz pomoć identifikacijskog broja X-ice.|
-|**Prioritet [1-5]**|4|
+|**Prioritet [1-5]**|2|
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 |**Identifikator**|**FZ-4**|
@@ -121,18 +121,18 @@ Nije potrebno navoditi dodatne aspekte.
 
 |**Identifikator**|**FZ-5**|
 |-------------|---------------|
-|**Zahtjev**|Sustav  će omogućiti prikaz katalog dostupnih jela iz baze podataka odobrenih jela. |
+|**Zahtjev**|Sustav  će omogućiti zaposleniku prikaz kataloga dostupnih jela iz baze podataka odobrenih jela. |
 |**Obrazloženje**|Iz baze podataka će se dohvatiti ponuda najuspješnije recenziranih obroka i na temelju toga će se definirati tri menija koji se sastoji od juhe, glavnog jela, prilog i desert.|
 |**Način provjere**|Temeljem evidencije proteklih narudžbi, sustav će zapisati da je određeno jelo na stanju i da nije bilo u ponudi duži period.|
-|**Prioritet [1-5]**|1|
+|**Prioritet [1-5]**|2|
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 |**Identifikator**|**FZ-6**|
 |-------------|---------------|
-|**Zahtjev**|Sustav će omogućiti uvid u stanje u modulu za izvještavanje.|
+|**Zahtjev**|Sustav će omogućiti voditelju uvid u stanje u modulu za izvještavanje.|
 |**Obrazloženje**|Mezo će pokazati evidentirane recenzije o nedavnim obrocima te koliko su popularna odrećena jela.|
 |**Način provjere**|Modul za izvještavanje bi mogao pokazati brzinu pripreme jela. To može biti indikator da se neka jela mogu unaprijed pripremiti, prilagoditi ili u potpunosti izpaciti iz menija.|
-|**Prioritet [1-5]**|2|
+|**Prioritet [1-5]**|1|
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 |**Identifikator**|**FZ-7**|
@@ -145,23 +145,32 @@ Nije potrebno navoditi dodatne aspekte.
 
 |**Identifikator**|**FZ-8**|
 |-------------|---------------|
-|**Zahtjev**|Sustav će omogućiti uklanjanje menija iz odobrenih jela.|
+|**Zahtjev**|Sustav će omogućiti studentu praćenje najpopularnijih obroka za taj mjesec.|
+|**Obrazloženje**|Studenti će imati priliku pratiti najpopularnija jela, stječući uvid u trenutne preferencije ostalih korisnika menze. Te im informacije mogu pomoći pri donošenju informiranih odluka o obroku i promicanju raznolikosti u njihovoj prehrani.|
+|**Način provjere**|Na početnoj stranici aplikacije bit će prikazana lista najpopularnijih jela za taj mjesec, sortirana prema broju recenzija ili narudžbi. Studenti će moći kliknuti na svako jelo radi detaljnijih informacija.|
+|**Prioritet [1-5]**|2|
+|**Izvor**|Studentski centar Varaždin (SCVZ)|
+
+|**Identifikator**|**FZ-9**|
+|-------------|---------------|
+|**Zahtjev**|Sustav će omogućiti voditelju uklanjanje menija iz odobrenih jela.|
 |**Obrazloženje**|Zbog nedovoljnog broja ocjena koje su ispod dozvoljenog praga ocjene, zaposlenik će moći ukloniti meniji iz ponude pri čemu se studentu neće više prikazivati u Mezo softverskom rješenju.|
 |**Način provjere**|Voditelj će imati pristup sučelju za uređivanje odobrenih jela. U njoj će biti omogućena opcija za uklanjanje pri čemu će se baza podataka ažurirati i pobrinuti da se meniji vise ne prikazuje studentima. |
-|**Prioritet [1-5]**|3|
+|**Prioritet [1-5]**|2|
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
+
 
 ## 3.1. Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
 U inicijalnoj verziji softvera biti će realizirani samo zahtjevi sa najvećim prioritetom. To uključuje:
 * **FZ-1** - Sustav će omogućiti korisnicima unos recenzije narudžbe kojeg su konzumirali.
 * **FZ-2** - Sustav će omogućiti korištenje poklon bonova.
-* **FZ-3** - Sustav će omogućiti studentima stvaranje à la carte narudžbi kroz Mezo aplikaciju.|
+* **FZ-6** - Sustav će omogućiti uvid u stanje u modulu za izvještavanje.
 * **FZ-7** - Sustav će omogućiti prijavu korisnika u sustav.
-* **FZ-8** - Sustav će omogućiti uklanjanje menija iz odobrenih jela.
 U budućim verzijama sustava, ostali zahtjevi će biti dodani. Kao što su:
+* **FZ-3** - Sustav će omogućiti studentima stvaranje à la carte narudžbi kroz Mezo aplikaciju.
 * **FZ-4** - Sustav će omogućiti studentima dodavanje narudžbi u košaricu.
 * **FZ-5** - Sustav  će omogućiti prikaz katalog dostupnih jela iz baze podataka odobrenih jela. 
-* **FZ-6** - Sustav će omogućiti uvid u stanje u modulu za izvještavanje.
+* **FZ-8** - Sustav će omogućiti uklanjanje menija iz odobrenih jela.
 
 # 4. NEFUNKCIONALNI ZAHTJEVI
 ## 4.1. Izgled softvera 
@@ -169,11 +178,8 @@ U budućim verzijama sustava, ostali zahtjevi će biti dodani. Kao što su:
 * **NFZ-2** - Sustav će koristiti paletu boja sa brendom korisnika
 * **NFZ-3** - Sustav će sadržavati moderan stil prepoznatljivog tipa
 
-## 4.2. Upotrebljivost softvera 
-* **NFZ-4** - Sustav će imati olakšan pristup za disleksične i slabovidne osobe.
-
-## 4.3. Sigurnost i privatnost 
-* **NFZ-5** - Sustav će upotrebljavati podatke studenata i zaposlenih u skladu sa odredbama GDPR-a.
+## 4.2. Sigurnost i privatnost 
+* **NFZ-4** - Sustav će upotrebljavati podatke studenata i zaposlenih u skladu sa odredbama GDPR-a.
 
 
 
