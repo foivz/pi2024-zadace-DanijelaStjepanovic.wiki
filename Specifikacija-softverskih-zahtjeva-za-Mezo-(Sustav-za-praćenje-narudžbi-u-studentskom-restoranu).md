@@ -89,7 +89,7 @@ Nije potrebno navoditi dodatne aspekte.
 
 |**Identifikator**|**FZ-1**|
 |-------------|---------------|
-|**Zahtjev**|Sustav će omogućiti korisnicima recenziranje narudžbe kojeg su konzumirali.|
+|**Zahtjev**|Sustav će omogućiti korisnicima unos recenzije narudžbe kojeg su konzumirali.|
 |**Obrazloženje**| Mezo će omogućiti korisnicima priliku recenzirati jelo koje su konzumirali pod predpostavkom da unaprijed nisu recenzirali taj obrok.|
 |**Način provjere**|Student će moći dati recenziju za narudžbu koja je bila unutar poslijednjih 24 sata. Ocjenjivanje je teljeneo na skali od 1 do 5, pri čemu se ocjenjuje okus i količina hrane. Moguć je unos komentara. Zbog toga, voditelj menze ima uvid o kvaliteti obroka |
 |**Prioritet [1-5]**|1|
@@ -106,8 +106,8 @@ Nije potrebno navoditi dodatne aspekte.
 |**Identifikator**|**FZ-3**|
 |-------------|---------------|
 |**Zahtjev**|Sustav će omogućiti stvaranje e à la carte narudžbi kroz Mezo aplikaciju.|
-|**Obrazloženje**|Mezo će omogućiti studentima naručivanje na aplikaciji umjesto na blagajni menze.|
-|**Način provjere**||
+|**Obrazloženje**|Mezo će omogućiti studentima naručivanje na aplikaciji umjesto na blagajni menze. Time bi se smanjilo čekanje tijekom kritičnih sati u menzi.|
+|**Način provjere**|Studentski dio aplikacije će prikazivati status narudžbe koji ima četiri faze: _narudžba zadana_, _u obradi_, _jelo pripremljeno_ i _posluženo_.|
 |**Prioritet [1-5]**||
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
 
