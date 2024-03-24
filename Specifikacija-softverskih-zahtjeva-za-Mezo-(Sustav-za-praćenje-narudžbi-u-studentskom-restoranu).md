@@ -114,25 +114,25 @@ Nije potrebno navoditi dodatne aspekte.
 |**Identifikator**|**FZ-4**|
 |-------------|---------------|
 |**Zahtjev**|Sustav će omogućiti zaposlenicima prikaz à la carte narudžbi kroz Mezo aplikaciju. |
-|**Obrazloženje**|Mezo će omogućiti zaposlenicima restorana detaljan pregled pojedine naručene narudžbe. Moći će |
+|**Obrazloženje**|Mezo će omogućiti zaposlenicima restorana detaljan pregled pojedine naručene narudžbe.|
 |**Način provjere**||
 |**Prioritet [1-5]**||
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 |**Identifikator**|**FZ-5**|
 |-------------|---------------|
-|**Zahtjev**||
-|**Obrazloženje**||
-|**Način provjere**||
-|**Prioritet [1-5]**||
+|**Zahtjev**|Sustav  će omogućiti prikaz katalog dostupnih jela iz baze podataka odobrenih jela. |
+|**Obrazloženje**|Iz baze podataka će se dohvatiti ponuda najuspješnije recenziranih obroka i na temelju toga će se definirati tri menija koji se sastoji od juhe, glavnog jela, prilog i desert.|
+|**Način provjere**|Temeljem evidencije proteklih narudžbi, sustav će zapisati da je određeno jelo na stanju i da nije bilo u ponudi duži period.|
+|**Prioritet [1-5]**|4|
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 |**Identifikator**|**FZ-6**|
 |-------------|---------------|
-|**Zahtjev**||
-|**Obrazloženje**||
-|**Način provjere**||
-|**Prioritet [1-5]**||
+|**Zahtjev**|Sustav će omogućiti uvid u stanje u modulu za izvještavanje.|
+|**Obrazloženje**|Mezo će pokazati evidentirane recenzije o nedavnim obrocima te koliko su popularna odrećena jela.|
+|**Način provjere**|Modul za izvještavanje bi mogao pokazati brzinu pripreme jela. To može biti indikator da se neka jela mogu unaprijed pripremiti, prilagoditi ili u potpunosti izpaciti iz menija.|
+|**Prioritet [1-5]**|2|
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
 
 |**Identifikator**|**FZ-7**|
