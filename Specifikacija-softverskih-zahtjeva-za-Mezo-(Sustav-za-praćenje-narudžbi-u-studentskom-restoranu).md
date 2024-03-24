@@ -166,7 +166,9 @@ U inicijalnoj verziji softvera biti će realizirani samo zahtjevi sa najvećim p
 * **FZ-2** - Sustav će omogućiti korištenje poklon bonova.
 * **FZ-6** - Sustav će omogućiti uvid u stanje u modulu za izvještavanje.
 * **FZ-7** - Sustav će omogućiti prijavu korisnika u sustav.
+
 U budućim verzijama sustava, ostali zahtjevi će biti dodani. Kao što su:
+
 * **FZ-3** - Sustav će omogućiti studentima stvaranje à la carte narudžbi kroz Mezo aplikaciju.
 * **FZ-4** - Sustav će omogućiti studentima dodavanje narudžbi u košaricu.
 * **FZ-5** - Sustav  će omogućiti prikaz katalog dostupnih jela iz baze podataka odobrenih jela. 
