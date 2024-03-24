@@ -181,5 +181,6 @@ U budućim verzijama sustava, ostali zahtjevi će biti dodani. Kao što su:
 ## 4.2. Sigurnost i privatnost 
 * **NFZ-4** - Sustav će upotrebljavati podatke studenata i zaposlenih u skladu sa odredbama GDPR-a.
 
+# 5. SKICE ZASLONA
 
 
