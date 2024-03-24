@@ -95,6 +95,8 @@ Nije potrebno navoditi dodatne aspekte.
 |**Prioritet [1-5]**|1|
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
 
+[Skica se nalazi ovdje.](https://github.com/foivz/pi2024-zadace-DanijelaStjepanovic/wiki/Specifikacija-softverskih-zahtjeva-za-Mezo-(Sustav-za-praćenje-narudžbi-u-studentskom-restoranu)#52-skica-zaslona-recenziranja-obroka-pizza-capricciosa)
+
 |**Identifikator**|**FZ-2**|
 |-------------|---------------|
 |**Zahtjev**|Sustav će omogućiti studentu korištenje poklon bonova.|
@@ -102,6 +104,8 @@ Nije potrebno navoditi dodatne aspekte.
 |**Način provjere**|Nakon što student uspješno recenzira obroke, na Mezi će se generirati poklon bon koji se može iskoristiti na blagajni. Sustav će povlačiti podatke iz baze podataka studenata i time će se voditi evidencija iskorištenih i dobivenih kupona.|
 |**Prioritet [1-5]**|1|
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
+
+[Skica se nalazi ovdje.](https://github.com/foivz/pi2024-zadace-DanijelaStjepanovic/wiki/Specifikacija-softverskih-zahtjeva-za-Mezo-(Sustav-za-praćenje-narudžbi-u-studentskom-restoranu)#53-skica-zaslona-za-praćenje-korisnika-i-njegovih-kupona)
 
 |**Identifikator**|**FZ-3**|
 |-------------|---------------|
@@ -142,6 +146,8 @@ Nije potrebno navoditi dodatne aspekte.
 |**Način provjere**|Nakon unosa podataka i klikom na _"Dalje"_ , korisnika se vodi do stranice sa nedavnim recenzijama ili ponudom menija.|
 |**Prioritet [1-5]**|1|
 |**Izvor**|Studentski centar Varaždin (SCVZ)|
+
+[Skica se nalazi ovdje.](https://github.com/foivz/pi2024-zadace-DanijelaStjepanovic/wiki/Specifikacija-softverskih-zahtjeva-za-Mezo-(Sustav-za-praćenje-narudžbi-u-studentskom-restoranu)#51-slika-zaslona-za-prijavu-u-sustav)
 
 |**Identifikator**|**FZ-8**|
 |-------------|---------------|
